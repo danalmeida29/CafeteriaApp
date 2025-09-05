@@ -1,0 +1,6 @@
+@CafeteriaApp1_HostAddress = http://localhost:5032
+
+GET {{CafeteriaApp1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
